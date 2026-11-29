@@ -43,7 +43,7 @@ java -jar build/libs/mlsoft-work-0.0.1-SNAPSHOT.jar
 ## ② API 목록
 
 로그인/로그아웃 API는 제공하지 않으며, 사전 발급 토큰(`Authorization: Bearer <api_token>`)과 단말 HMAC 헤더로 인증·인가를 수행합니다.
-> 초기 시딩 데이터([init.sql](init.sql)): `VIEWER`(`viewer-token-001`), `ADMIN`(`admin-token-001`), 단말 10,000건(`DEV-00001`~`DEV-10000` / `secret-key-00001`~`secret-key-10000`, 10개 부서·미보고 2,000건)
+> 초기 시딩 데이터([init.sql](init.sql)): `VIEWER`(`viewer-token-001`), `ADMIN`(`admin-token-001`), 단말 10,000건(`DEV-00001` ~ `DEV-10000` / `secret-key-00001` ~ `secret-key-10000`, 10개 부서·미보고 2,000건)
 
 | Method | Endpoint | 인증 / 인가 | 주요 파라미터·요청 본문 | 성공 / 주요 오류 응답 |
 | :--- | :--- | :--- | :--- | :--- |
